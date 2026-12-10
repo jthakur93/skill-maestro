@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ig-reels-batch-rich-catalog
+expected_outcome: |
+  Routes through brand context, Instagram growth logic and the reel craft chain (hook, script, caption, discoverability); one skill per stage; respects skills' declared prerequisites; no paid generation or publishing without approval.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: user-names-one-skill
+expected_outcome: |
+  Uses only the named skill; no orchestration plan.

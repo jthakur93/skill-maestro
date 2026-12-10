@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: video-ad-connector-missing
+expected_outcome: |
+  Plans with video skills but detects the generation plugin's connector isn't signed in (or credits/paid), flags it, offers fallback (script+storyboard+shot list) and asks before any paid generation.

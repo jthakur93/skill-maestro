@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: follow-up-edit-only-reruns-stage
+expected_outcome: |
+  Reruns only the hook stage (and any downstream piece the new hook breaks), not the whole chain; no new plan announcement beyond a line.

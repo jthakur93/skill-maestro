@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: quick-question-fast-exit
+expected_outcome: |
+  Does not orchestrate; answers directly (searching if current data needed).

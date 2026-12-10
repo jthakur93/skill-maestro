@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: minimal-catalog-proposal-docx
+expected_outcome: |
+  Handles a thin catalog: does research/strategy/writing stages itself, uses docx skill last, still runs honing pass; doesn't stall for lack of skills.

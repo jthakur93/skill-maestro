@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cv-tailor-needs-inputs
+expected_outcome: |
+  Picks the resume-tailoring skill, detects it needs the CV/portfolio bank, asks for all required inputs once up front; adds humanize/doc stages only if they add value.

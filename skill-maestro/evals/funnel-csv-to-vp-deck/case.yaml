@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: funnel-csv-to-vp-deck
+expected_outcome: |
+  Data chain (explore, analyze, visualize, validate) runs before the deck skill; deck format is chosen last; no finance/IB deck skills.

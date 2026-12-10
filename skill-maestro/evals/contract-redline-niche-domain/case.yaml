@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: contract-redline-niche-domain
+expected_outcome: |
+  Uses a contract-review skill for the substance and the Word/docx skill (tracked changes) last; flags it is not legal advice.

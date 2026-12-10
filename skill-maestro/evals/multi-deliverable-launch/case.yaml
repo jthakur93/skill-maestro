@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: multi-deliverable-launch
+expected_outcome: |
+  Treats it as several deliverables: shared context/strategy once, then a short chain per deliverable; confirms scope before running many deliverables.
