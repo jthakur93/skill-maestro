@@ -1,0 +1,38 @@
+name: Wrong skill picked
+description: Maestro chose the wrong skill, skipped a stage or over-orchestrated
+labels: ["routing"]
+body:
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Your prompt
+      description: What you asked Claude, as close to word for word as you can.
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: The plan Maestro showed
+      description: Copy the "Plan:" line and the "Built with:" line.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should have picked
+      description: Which skill or stage was wrong, missing or unnecessary.
+    validations:
+      required: true
+  - type: textarea
+    id: library
+    attributes:
+      label: Your skill library
+      description: Roughly how many skills, and the plugins or skills relevant to this task.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Where you ran it
+      options:
+        - Claude app (web, desktop or mobile)
+        - Claude Code
+        - Other

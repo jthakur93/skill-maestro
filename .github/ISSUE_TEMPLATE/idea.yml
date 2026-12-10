@@ -1,0 +1,11 @@
+name: Idea or improvement
+description: Suggest a new deliverable type, stage map or quality check
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should Maestro do differently, and for which kind of task?
+    validations:
+      required: true
