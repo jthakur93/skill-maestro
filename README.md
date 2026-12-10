@@ -39,7 +39,7 @@ It works with any skill library, from a handful of built-ins to 300+ plugin skil
 
 ## Install
 
-**Claude apps:** download `skill-maestro.skill` from [Releases](../../releases) and upload it wherever you manage your skills.
+**Claude apps:** download [`skill-maestro.skill`](https://github.com/jthakur93/skill-maestro/raw/main/dist/skill-maestro.skill) and upload it wherever you manage your skills.
 
 **Claude Code:**
 ```bash
