@@ -140,3 +140,7 @@ Found a task where Maestro picked the wrong skill? [Open an issue](https://githu
 ## License
 
 [MIT](LICENSE) © Jyoti Thakur
+
+---
+
+<sub>Skill Maestro is an independent open-source project. It is not affiliated with, endorsed by or sponsored by Anthropic. Claude is a trademark of Anthropic, PBC, used here only to describe compatibility.</sub>

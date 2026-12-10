@@ -5,4 +5,4 @@ timeout_seconds: 600
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 ---
 
-can you tighten the copy on my furniture brand's homepage (maisonaravel.com) and also make sure we start showing up when people ask chatgpt for luxury furniture brands in india
+can you tighten the copy on my ceramics brand's homepage (claywell.example) and also make sure we start showing up when people ask chatgpt for handmade tableware brands
